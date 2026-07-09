@@ -1,3 +1,5 @@
 print(2)
 print(5)
 print("systemfull")
+print("i think i have understand something of my project atleast something of my project in which i have difficulty for some months that i have understand in one day ")
+print("it feels really good to finally know some thing a little bit of struggle is i think finally paying off somehow")
